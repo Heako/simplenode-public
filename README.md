@@ -6,7 +6,11 @@ A desktop app for building AI generation workflows as a node graph: connect prom
 
 ## Download and install (no technical skills needed)
 
-1. **Download** the `SimpleNode_x.y.z_universal.dmg` file of the latest version from the [Releases](https://github.com/Heako/simplenode-public/releases/latest) page. It works on all recent Macs (Apple M1 to M4 chips, or Intel), with macOS 11 or later.
+SimpleNode runs on macOS; the Windows version is coming soon. Downloads are on the [Releases](https://github.com/Heako/simplenode-public/releases/latest) page.
+
+### On a Mac
+
+1. **Download** the `SimpleNode_x.y.z_universal.dmg` file of the latest version. It works on all recent Macs (Apple M1 to M4 chips, or Intel), with macOS 11 or later.
 2. **Open** the downloaded file, then drag the **SimpleNode** icon onto the **Applications** folder.
 3. **Launch SimpleNode** from the Applications folder (or Launchpad).
 
@@ -24,12 +28,28 @@ xattr -dr com.apple.quarantine /Applications/SimpleNode.app
 
 **For the Compositor**, also install ffmpeg, once: install [Homebrew](https://brew.sh), then type `brew install ffmpeg` in the Terminal. The rest of the app works without it.
 
+### On Windows (coming soon)
+
+The Windows installer isn't published yet. Once it is:
+
+1. **Download** the `SimpleNode_x.y.z_x64-setup.exe` file of the latest version. It works on Windows 10 and 11 (64-bit).
+2. **Open** the downloaded file. It installs SimpleNode for your account, without asking for an administrator password, and adds it to the Start menu.
+3. **Launch SimpleNode** from the Start menu.
+
+**Windows may show "Windows protected your PC"**, because the app isn't signed with a Microsoft certificate yet. This is expected: click **More info**, then **Run anyway**.
+
+**For the Compositor**, also install ffmpeg, once: open **Terminal** (or PowerShell), type `winget install Gyan.FFmpeg` and press Enter, then restart SimpleNode. The rest of the app works without it.
+
+### First steps
+
 **On first launch, SimpleNode guides you** through creating your [fal.ai](https://fal.ai) account, the service that generates the images and videos, adding some credit to it and pasting your key. You can pick [WaveSpeed](https://wavespeed.ai) instead: it runs most of the models (26 of them), but not Recast, the LLM tools nor a few models, which need a fal key. fal.ai bills each generation per unit (from a few cents for an image to about a dollar for a video). Your key stays on your computer.
 
 ## Features
 
 - **Node canvas**: drag and drop from the library, right-click to add a node, undo / redo, links colored by type (text, image, video).
-- **Nodes**: Prompt, Import (image or video), Preview, Router, Prompt Concatenator, Crop, Grid Crop, Camera angles, Extract frame, Style analysis (light, colour, grain, lens and framing measured on a photo, free), Grain match (adds a reference photo's grain to a generated image, free), Lens (35, 50 or 80mm presets, Canon and Leica renderings, as prompt text, free), Film (grades an image like 16 Kodak and Fujifilm stocks, with fine-tuning, free), Video → Prompt, Upscale image, Upscale / Export, Prompt Enhancer, Image Describer, Video Describer, LLM.
+- **Nodes**: Prompt, Import (image or video), Preview, Router, Prompt Concatenator, Crop, Grid Crop, Camera angles, Extract frame, Video → Prompt, Upscale image, Upscale / Export, Prompt Enhancer, Image Describer, Video Describer, LLM.
+- **Pro nodes** (SimpleNode Pro; free users see their live preview): Image filters (about 65 presets: black and white film, tints, duotone, split tone, bloom, grain…), Film (16 Kodak and Fujifilm stocks, with fine-tuning), Levels, Exposure, Hue/Saturation, Color balance, Grain, Gaussian / Motion / Lens blur, Watercolor, Grain match (a reference photo's grain on a generated image), Lens (35, 50 or 80mm presets, Canon and Leica renderings, as prompt text) and Style analysis (light, colour, grain, lens and framing measured on a photo). All run on your computer, live, the original kept.
+- **SimpleNode Free and Pro**: Free has every AI model and generation node, for up to 3 projects. Pro (€59 before tax, one-time, on 2 computers) adds unlimited projects and the Pro nodes; it unlocks for good every Pro node released during your first year, and an optional €29 renewal adds a year of new ones. App updates are free for everyone. Buy from Settings → License or on [simplenode.app](https://simplenode.app).
 - **Image models**: Nano Banana Pro / 2, Seedream 5.0 Pro / 5.0 Lite / 4.5, GPT Image 2, FLUX.2 [pro], FLUX.1 Kontext [pro], Qwen Image 3, Recraft V4 Pro, Ideogram V3, FLUX.1 [schnell]. With reference images connected, the app uses the model's "edit" version.
 - **Video models**: Kling 4 / 3 Pro / 2.5 Turbo Pro, MiniMax H3 / H3 Max, Seedance 2.5 / 2.0 / 1.0 Pro, Seedance 2.5 Motion transfer and Character swap (with a reference video, up to 30 s), reference-to-video with images (Seedance 2.5 Reference, up to 30 images, with a 480p draft; MiniMax H3 / H3 Max Reference, up to 9 images), Veo 3.1 / 3.1 Fast, Hailuo 02, Wan 2.5, LTX-2. Start and end image depending on the model.
 - **Recast**: from a source video and a character image, two modes. **Replace** keeps the scene, lighting, camera and sound, and replaces the people with your characters (H3 Max Recast, up to 4 characters; Wan 2.2 Animate Replace). **Motion** animates your character, in their own setting, with the gestures and camera of the video (Kling 3 Motion Control Pro / Standard).
