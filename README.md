@@ -6,7 +6,7 @@ A desktop app for building AI generation workflows as a node graph: connect prom
 
 ## Download and install (no technical skills needed)
 
-SimpleNode runs on macOS; the Windows version is coming soon. Downloads are on the [Releases](https://github.com/Heako/simplenode-public/releases/latest) page.
+SimpleNode runs on macOS. Downloads are on the [Releases](https://github.com/Heako/simplenode-public/releases/latest) page.
 
 ### On a Mac
 
@@ -27,18 +27,6 @@ xattr -dr com.apple.quarantine /Applications/SimpleNode.app
 ```
 
 **For the Compositor**, also install ffmpeg, once: install [Homebrew](https://brew.sh), then type `brew install ffmpeg` in the Terminal. The rest of the app works without it.
-
-### On Windows (coming soon)
-
-The Windows installer isn't published yet. Once it is:
-
-1. **Download** the `SimpleNode_x.y.z_x64-setup.exe` file of the latest version. It works on Windows 10 and 11 (64-bit).
-2. **Open** the downloaded file. It installs SimpleNode for your account, without asking for an administrator password, and adds it to the Start menu.
-3. **Launch SimpleNode** from the Start menu.
-
-**Windows may show "Windows protected your PC"**, because the app isn't signed with a Microsoft certificate yet. This is expected: click **More info**, then **Run anyway**.
-
-**For the Compositor**, also install ffmpeg, once: open **Terminal** (or PowerShell), type `winget install Gyan.FFmpeg` and press Enter, then restart SimpleNode. The rest of the app works without it.
 
 ### First steps
 
