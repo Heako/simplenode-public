@@ -35,6 +35,7 @@ xattr -dr com.apple.quarantine /Applications/SimpleNode.app
 ## Features
 
 - **Node canvas**: drag and drop from the library, right-click to add a node, undo / redo, links colored by type (text, image, video).
+- **Moodboard**: up to 8 reference photos in one node; a single link gives them all to a model, an LLM or the Image Describer, instead of one Import and one link per photo.
 - **Nodes**: Prompt, Import (image or video), Preview, Router, Prompt Concatenator, Crop, Grid Crop, Camera angles, Extract frame, Video → Prompt, Upscale image, Upscale / Export, Prompt Enhancer, Image Describer, Video Describer, LLM.
 - **Pro nodes** (SimpleNode Pro; free users see their live preview): Image filters (about 65 presets: black and white film, tints, duotone, split tone, bloom, grain…), Film (16 Kodak and Fujifilm stocks, with fine-tuning), Levels, Exposure, Hue/Saturation, Color balance, Grain, Gaussian / Motion / Lens blur, Watercolor, Grain match (a reference photo's grain on a generated image), Lens (35, 50 or 80mm presets, Canon and Leica renderings, as prompt text) and Style analysis (light, colour, grain, lens and framing measured on a photo). All run on your computer, live, the original kept.
 - **Runware (Pro)**: a third provider, on your own Runware account, for open image models (FLUX.2 [dev] and [klein], FLUX.1 Kontext [dev], FLUX.1 [dev], or any Runware model by its AIR id), with up to four reference images and an adjustable content filter.
