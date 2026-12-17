@@ -30,7 +30,7 @@ xattr -dr com.apple.quarantine /Applications/SimpleNode.app
 
 ### First steps
 
-**On first launch, SimpleNode guides you** through creating your [fal.ai](https://fal.ai) account, the service that generates the images and videos, adding some credit to it and pasting your key. You can pick [WaveSpeed](https://wavespeed.ai) instead: it runs most of the models (26 of them), but not Recast, the LLM tools nor a few models, which need a fal key. fal.ai bills each generation per unit (from a few cents for an image to about a dollar for a video). Your key stays on your computer.
+**On first launch, SimpleNode guides you** through creating your [fal.ai](https://fal.ai) account, the service that generates the images and videos, adding some credit to it and pasting your key. You can pick [WaveSpeed](https://wavespeed.ai) instead: it runs most of the models, Recast (with Wan 2.2 Animate or Kling Motion Control), upscaling and the LLM nodes; Video Describer, Camera angles and a few models need a fal key. fal.ai bills each generation per unit (from a few cents for an image to about a dollar for a video). Your key stays on your computer.
 
 ## Features
 
@@ -56,9 +56,9 @@ xattr -dr com.apple.quarantine /Applications/SimpleNode.app
 - **BytePlus ModelArk (optional)**: Seedance 2.5 with an AI-created character whose face shows, which fal refuses. The character goes through an **AI Portrait** validated by BytePlus, or through a trusted **Seedream** image. AI Portrait, Seedance 2.5 and Seedream (BytePlus) nodes, with your own account and keys. Step-by-step setup: [docs/byteplus-guide.md](docs/byteplus-guide.md).
 - **Share a workflow**: the Share button sends it by e-mail (or saves a `.simplenode` file) with its imported images and videos, never your keys or results. The recipient double-clicks the file to open it in SimpleNode.
 - **Canvas**: magnetic snapping while you drag nodes (hold ⌘ to move freely), and Tidy (⇧L) closes the gaps while keeping your layout.
-- **Running**: "Run all" or run a single node, and a Stop button. A paid node that already has a result is never run again by "Run all", so you never pay twice; the estimated cost shows before launching.
+- **Running**: "Run all" or run a single node, and a Stop button. "Run all" lists the paid nodes and their estimated cost before anything runs, and can redo only the ones that changed.
 - **Projects**: home page with your files, thumbnails, trash, autosave.
-- **WaveSpeed (alternative to fal)**: with a WaveSpeed key, 26 of the models run on WaveSpeed: Nano Banana, Seedream, GPT Image 2, FLUX, Qwen Image 3, Recraft, Kling, MiniMax H3, Seedance, Veo 3.1, Hailuo, Wan, LTX, ElevenLabs. Recast also runs there with Wan 2.2 Animate Replace and Kling Motion Control, its segments cut and joined on your computer with ffmpeg. The LLM node, the Prompt Enhancer and the Image Describer run there too, on WaveSpeed's own LLM models (Gemini 3.1 Flash Lite, Qwen, DeepSeek). Settings come from WaveSpeed's own schema, and the cost shown is WaveSpeed's price. **Settings → Provider** picks who runs everything; with WaveSpeed, nothing goes to fal, and what only fal offers is marked "fal only".
+- **WaveSpeed (alternative to fal)**: with a WaveSpeed key, most of the models run on WaveSpeed: Nano Banana, Seedream, GPT Image 2, FLUX, Qwen Image 3, Recraft, Kling, MiniMax H3, Seedance, Veo 3.1, Hailuo, Wan, LTX, ElevenLabs. Recast also runs there with Wan 2.2 Animate Replace and Kling Motion Control, its segments cut and joined on your computer with ffmpeg. The LLM node, the Prompt Enhancer and the Image Describer run there too, on WaveSpeed's own LLM models (Gemini 3.1 Flash Lite, Qwen, DeepSeek). Settings come from WaveSpeed's own schema, and the cost shown is WaveSpeed's price. **Settings → Provider** picks who runs everything; with WaveSpeed, nothing goes to fal, and what only fal offers is marked "fal only".
 - **Settings**: fal.ai and WaveSpeed keys (WaveSpeed balance shown), BytePlus keys (optional), price of each model, actual spending per model, local storage management.
 
 ## Credits
